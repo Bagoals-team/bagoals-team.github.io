@@ -10,10 +10,11 @@
 <main>
 <p class="brand">🥯 Bagoals</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective November 27, 2026</p>
+<p class="meta">Effective November 28, 2026</p>
 
 <p class="lead">Bagoals helps you turn a goal into one small daily habit. We collect only what the app
-needs to do that. We don't sell your data, show ads, or track you across other apps or websites.</p>
+needs to do that. We don't sell your goals, notes, or health data. Bagoals may show a few ads, and they're
+only personalized if you allow it.</p>
 
 <p>Bagoals is made by Yunseong Kim ("we", "us"). This policy explains what
 we collect, why, who it's shared with, and the choices you have. Questions:
@@ -23,12 +24,19 @@ we collect, why, who it's shared with, and the choices you have. Questions:
 <p>When you use Bagoals, this is saved to your account. Only you can see it.</p>
 <ul>
   <li><strong>Account:</strong> your email address and password (stored securely by our auth provider, never in
-    plain text), or, if you sign in with Google, the email and basic profile details Google shares.</li>
+    plain text); or, if you sign in with Google, the email and basic profile details Google shares; or, if you
+    sign in with Apple, the email Apple shares (which can be a private relay address) and the name you choose
+    to share the first time.</li>
+  <li><strong>Sign in with Apple token:</strong> if you sign in with Apple, a token from Apple, kept only so
+    that deleting your account also disconnects Bagoals from your Apple ID. It can't be read by the app.</li>
   <li><strong>Username</strong> you choose.</li>
   <li><strong>Your goals and bagoals:</strong> the goal you write, the daily mission, and your answers to its
     setup questions.</li>
-  <li><strong>Progress:</strong> which days you did each bagoal, the time you took a start photo (not the
-    photo), and the hours of rest from your bedtime and morning taps for sleep bagoals.</li>
+  <li><strong>Progress:</strong> which days you did each bagoal, your daily target, the time you took a start
+    photo (not the photo), and the hours of rest from your bedtime and morning taps for sleep bagoals.</li>
+  <li><strong>From Apple Health</strong> (only for bagoals checked by Health, and only if you allow it): on a
+    day Health completes a bagoal, that day's number for it, for example 8,240 steps, 25 exercise minutes, or
+    7.2 hours asleep. See "Apple Health" below.</li>
   <li><strong>Your shop:</strong> the bagels you collect (type, rarity, and the bagoal they came from), and
     which bagel each weekly batch will bake.</li>
   <li><strong>Ending a bagoal:</strong> the reason category you pick (for example "I reached my goal" or
@@ -45,6 +53,10 @@ we collect, why, who it's shared with, and the choices you have. Questions:
   <li><strong>Sleep reminder times</strong> and your bedtime tap until the morning check-in.</li>
   <li><strong>An unfinished new bagoal</strong> (so you can pick up where you left off), your AI choice, and
     notification settings.</li>
+  <li><strong>Screen Time choices:</strong> the apps you pick for a Screen Time bagoal (kept by iOS as a
+    private code Bagoals can't read), when your limit was reached, and your lock and bedtime-nudge settings.</li>
+  <li><strong>Your answers when asking for more time</strong> on a locked app. They aren't saved at all.</li>
+  <li><strong>Your sign-in session</strong>, kept in your phone's secure Keychain.</li>
 </ul>
 <p>Notes from a bagoal that ended without a bagel are kept on your phone for 4 weeks, then deleted. Deleting
 the app or your account erases everything stored on the phone. It isn't backed up by us.</p>
@@ -58,32 +70,92 @@ what will be sent" screen</strong> are sent. Nothing else from your account is i
 notes, photos, or history. Text that sounds like a crisis is never sent. Anthropic processes this under its
 commercial terms and privacy policy (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>).</p>
 
+<h2>Apple Health</h2>
+<p>Some bagoals, like steps, exercise minutes, mindful minutes, or sleep, can be checked with Apple Health, so
+they complete themselves. Bagoals asks for each type of Health data only when you lock in a bagoal that needs
+it, and only to <strong>read</strong> it. It never writes to Health.</p>
+<ul>
+  <li>Bagoals reads the day's total for the bagoal's type (for example, today's steps) to show your progress
+    and mark the day done. Only a completed day's number is saved to your account (see above).</li>
+  <li>Health data is <strong>never</strong> used for advertising or marketing, never sold, and never shared
+    with anyone, including the AI. It isn't stored in iCloud by us.</li>
+  <li>You can turn Health access on or off anytime in the Health app → Sharing → Apps → Bagoals. Without it,
+    you mark days done yourself.</li>
+</ul>
+
+<h2>Screen Time</h2>
+<p>Screen Time bagoals ("at most 1 hour a day on the apps I pick") use Apple's Screen Time, with your
+permission. You pick the apps in Apple's own picker, and iOS gives Bagoals only a private code for them:
+<strong>Bagoals never learns which apps you picked</strong>, and never sees how many minutes you used.
+iOS only tells the app when you pass parts of your limit (for example, half of it, or all of it).</p>
+<ul>
+  <li>All of this stays on your phone. The only thing saved to your account is which days you stayed under
+    your limit.</li>
+  <li>If you turn on "Lock the apps when I hit my limit", the lock is set by you and runs on your phone. If
+    you turn on bedtime nudges for a sleep bagoal, the reminders are also sent by your phone.</li>
+  <li>Screen Time data is never sold, used for ads, or shared with anyone, including the AI.</li>
+  <li>You can turn Screen Time access off in iPhone Settings → Screen Time. Ending the bagoal stops it and
+    lifts any lock.</li>
+</ul>
+
+<h2>Ads</h2>
+<p>To keep Bagoals free, it may show a small number of full-screen ads from <strong>Google AdMob</strong>:
+for example, after you collect a bagel, or after a few minutes of use, with a gap between ads and a daily
+limit. There are no ads on your first day, while you set up a bagoal, write notes, or sign in, or after
+crisis support was shown.</p>
+<ul>
+  <li><strong>Nothing you write or track goes to advertisers:</strong> no goals, answers, notes, photos,
+    Health data, Screen Time data, or username. Ads are never chosen from your bagoals.</li>
+  <li><strong>Personalized ads only with your permission.</strong> iOS asks whether Bagoals may track you
+    ("Allow Tracking"). If you say yes, Google may use your device's advertising identifier and similar
+    information to show ads based on your interests. If you say no, you see non-personalized ads, chosen
+    without that identifier. You can change this anytime in iPhone Settings → Privacy &amp; Security →
+    Tracking, or in Bagoals → Settings → Ad choices where it's offered.</li>
+  <li><strong>What Google receives</strong> to show and measure ads: your device's advertising identifier (only
+    if you allow tracking), IP address, device type and settings, and ad interactions (like whether an ad was
+    shown or tapped). Google handles this under its own policies:
+    <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps
+    that use its services</a>.</li>
+  <li>Ads are limited to general-audience content.</li>
+</ul>
+
 <h2>Who we share data with</h2>
 <p>Only the services that run Bagoals, and only for that purpose:</p>
 <ul>
   <li><strong>Supabase</strong>: hosts our database, sign-in, and server functions (in the United States).</li>
   <li><strong>Anthropic</strong>: writes AI suggestions, only if you allow it (see above).</li>
-  <li><strong>Google</strong>: only if you choose "Continue with Google" to sign in.</li>
+  <li><strong>Google</strong>: if you choose "Continue with Google" to sign in, and, when ads are shown, Google
+    AdMob (see "Ads" above).</li>
+  <li><strong>Apple</strong>: only if you choose "Continue with Apple" to sign in, and to disconnect it when
+    you delete your account. Apple Health and Screen Time run on your phone; we don't send their data to
+    Apple or anyone else.</li>
 </ul>
-<p>We don't sell or rent your data, and we don't share it with advertisers or data brokers. We may disclose
-data if required by law.</p>
+<p>We don't sell or rent your goals, answers, notes, Health or Screen Time data, and we don't share them with
+advertisers or data brokers. Under some US state laws (such as California's), letting an ad network use a
+device identifier for personalized ads can count as "sharing". You can opt out by not allowing tracking (or
+turning it off in iPhone Settings), which keeps your ads non-personalized. We may disclose data if required
+by law.</p>
 
 <h2>What we don't do</h2>
 <ul>
-  <li>No ads, no advertising IDs, and no tracking across other apps or websites.</li>
+  <li>No tracking across other apps or websites unless you allow it for ads, and no ads chosen from your
+    bagoals.</li>
   <li>No analytics on what you write. Our server logs record status codes and request IDs, never your goals,
     answers, or notes.</li>
   <li>No reading of your photos library: the camera is used only for start photos, which stay on your phone.</li>
+  <li>No selling or sharing of Health or Screen Time data, ever.</li>
 </ul>
 
-<h2>Notifications</h2>
+<h2>Notifications and sharing</h2>
 <p>Reminders are scheduled on your phone. Their text never includes your goals, because it can show on
-your lock screen.</p>
+your lock screen. Share cards (a bagel or your streak) are images you choose to share; they never include
+your goals, notes, or name.</p>
 
 <h2>Keeping and deleting your data</h2>
 <p>We keep your data while your account exists. You can delete your account anytime in the app
 (Settings → Delete account). That permanently deletes your account and everything stored on our servers,
-and erases the Bagoals data on that phone. You can also email us to ask for a copy of your data or to have
+disconnects Sign in with Apple if you used it, stops any Screen Time tracking and locks, and erases the
+Bagoals data on that phone. You can also email us to ask for a copy of your data or to have
 it corrected or deleted.</p>
 
 <h2>Security</h2>
